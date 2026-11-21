@@ -1,6 +1,6 @@
 # Audio Visualizer
 
-A minimalist, hardware-inspired real-time music visualizer built with React 19, TypeScript, and `@ui-sdk/react`.
+A minimalist, hardware-inspired real-time music visualizer built with React 19, TypeScript, and the Web Audio API.
 
 ## Features
 
@@ -22,7 +22,7 @@ A minimalist, hardware-inspired real-time music visualizer built with React 19, 
 ## Tech Stack
 
 - **Framework**: React 19
-- **Components**: `@ui-sdk/react` & `@ui-sdk/core`
+- **Audio & Rendering**: Web Audio API & HTML5 Canvas
 - **Build Tool**: Vite
 - **Language**: TypeScript
 - **Testing**: Vitest & Testing Library
