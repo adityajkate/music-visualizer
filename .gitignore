@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Agent & Skills files (do not push)
+.agents/
+skills-lock.json
+AGENTS.md
+
+# Logs & temp
+*.log
+.DS_Store
+Thumbs.db
