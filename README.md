@@ -27,22 +27,6 @@ A minimalist, hardware-inspired real-time music visualizer built with React 19, 
 - **Language**: TypeScript
 - **Testing**: Vitest & Testing Library
 
-## Getting Started
-
-```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-
-# Build for production
-npm run build
-
-# Run tests
-npm test
-```
-
 ## License
 
 MIT
